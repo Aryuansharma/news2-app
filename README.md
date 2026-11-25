@@ -100,6 +100,6 @@ AS-Browser was created to explore how multiple online utilities can be organized
 
 This project is intended for learning and portfolio demonstration. Add a "LICENSE" file if you wish to distribute it under a specific open-source license.
 
----
+-----------
 
 AS-Browser — Multiple digital experiences, one smart hub. [https://aryuansharma.github.io/news2-app/]
