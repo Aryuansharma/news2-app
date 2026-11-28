@@ -1,6 +1,6 @@
 ◈ AS-Browser — Smart Hub
 
-AS-Browser is a browser-style web hub that brings everyday digital experiences together in one interface. It combines weather updates, news, stock quotes, music, web search, and online games in a modern, responsive dashboard.
+This-Browser is a browser-style web hub that brings everyday digital experiences together in one interface. It combines weather updates, news, stock quotes, music, web search, and online games in a modern, responsive dashboard.
 
 Built using HTML, CSS, and JavaScript, the project explores interactive UI development, API integration workflows, data visualization, and frontend customization.
 
