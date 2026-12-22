@@ -1,4 +1,4 @@
-◈ AS-Browser — Smart Hub
+◈ AS-Browser style application — Smart Hub
 
 This-Browser is a browser-style web hub that brings everyday digital experiences together in one interface. It combines weather updates, news, stock quotes, music, web search engine, and online games in a modern, responsive dashboard.
 
