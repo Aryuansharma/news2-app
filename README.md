@@ -96,7 +96,7 @@ AS-Browser was created to explore how multiple online utilities can be organized
 - Add automated testing and more maintainable component structure.
 - Securely manage API credentials through a backend where required.
 
-📄 License
+📄 License of the project 
 
 This project is intended for learning and portfolio demonstration. Add a "LICENSE" file if you wish to distribute it under a specific open-source license.
 
