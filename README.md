@@ -102,4 +102,4 @@ This project is intended for learning and portfolio demonstration. Add a "LICENS
 
 -----------
 
-AS-Browser — Multiple digital experiences, one smart hub. [https://aryuansharma.github.io/news2-app/]
+AS-Browser — Multiple digital experiences, one smart hub.[https://aryuansharma.github.io/news2-app/]
